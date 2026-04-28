@@ -278,7 +278,7 @@ print(f"LSTM Test Accuracy: {lstm_result['test_acc']:.4f}")
 
 ## Screenshots
 
-> _Add screenshots of the Streamlit dashboard tabs (Candlestick, Indicators, Model, Backtest) here._
+![alt text](image.png)
 
 ---
 
