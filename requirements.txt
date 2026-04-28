@@ -1,0 +1,29 @@
+# ── Data ──────────────────────────────────────────────────────────────────────
+yfinance>=0.2.54                 # 0.2.54+ fixes YFTzMissingError on forex =X tickers
+pandas==2.2.2
+numpy==1.26.4
+pandas-datareader==0.10.0        # Stooq fallback
+
+# ── Machine Learning ──────────────────────────────────────────────────────────
+scikit-learn==1.5.0
+xgboost==2.0.3                   # optional; comment out if not needed
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+plotly==5.22.0
+streamlit==1.56.0
+
+# ── Deep Learning (optional LSTM) ─────────────────────────────────────────────
+# torch==2.3.0                   # uncomment to enable LSTM model
+# Install CPU-only with:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+requests==2.32.2
+python-dotenv==1.0.1
+joblib==1.4.2
+
+# ── Dev / test ────────────────────────────────────────────────────────────────
+pytest==8.2.1
+ipykernel==6.29.4  
+
+pillow==12.2.0              # Jupyter notebook support
